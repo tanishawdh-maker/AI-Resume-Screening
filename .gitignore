@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+pytest-cache-files-*/
 .venv/
 venv/
 .env
@@ -16,4 +17,3 @@ outputs/plots/*
 !outputs/ranked_results/.gitkeep
 !outputs/plots/.gitkeep
 models/artifacts/*
-
