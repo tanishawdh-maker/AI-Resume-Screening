@@ -1,0 +1,17 @@
+Sara Nguyen
+Email: sara.nguyen@example.com
+
+Education
+MS Data Analytics, DePaul University, 2025
+
+Skills
+SQL, Excel, statistics, Python, pandas, data visualization
+
+Projects
+- Built Excel and Python reports for sales trends and customer segments.
+- Created exploratory charts and summarized findings for a class project.
+
+Experience
+Analytics Volunteer, Local Nonprofit, 2024
+- Cleaned donation data and prepared monthly summaries.
+

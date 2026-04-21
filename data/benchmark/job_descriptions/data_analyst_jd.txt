@@ -1,0 +1,17 @@
+Job Title: Data Analyst - Product Insights
+
+Responsibilities
+- Analyze product funnels, retention, onboarding, and KPI trends using SQL, Excel, and BI dashboards.
+- Build Tableau or Power BI reports that help stakeholders make decisions.
+- Present insights clearly and partner with product managers on experiment readouts.
+
+Required Skills
+SQL, Excel, Tableau, statistics, data visualization, product analytics
+
+Preferred Skills
+Python, Power BI, A/B testing, cohort analysis, dashboarding
+
+Qualifications
+- Bachelor's or Master's degree in Analytics, Business, Information Systems, Statistics, or related field.
+- Entry-level or internship experience is acceptable.
+

@@ -1,0 +1,19 @@
+Emma Roberts
+Email: emma.roberts@example.com
+LinkedIn: https://www.linkedin.com/in/emmaroberts
+
+Education
+MS Business Analytics, University of Texas at Dallas, 2025
+
+Skills
+SQL, Excel, Tableau, product analytics, statistics, data visualization, A/B testing, cohort analysis, Python
+
+Projects
+- Built Tableau dashboards for product funnel health and weekly KPI reporting across 1.2M user events.
+- Analyzed onboarding A/B test results in SQL and Python, identifying a 14% lift in activation.
+- Designed cohort retention reports for product managers and presented recommendations.
+
+Experience
+Product Analyst Intern, GrowthSuite, 2024
+- Partnered with stakeholders to define metrics and troubleshoot dashboard data quality issues.
+

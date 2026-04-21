@@ -1,0 +1,17 @@
+Lina Wong
+Email: lina.wong@example.com
+
+Education
+MS Data Science, University of Washington, 2025
+
+Skills
+Python, machine learning, NLP, Streamlit, pandas, scikit-learn, prompt engineering
+
+Projects
+- Built a Streamlit chatbot prototype using prompt engineering and document chunks for a course project.
+- Trained a text classifier in scikit-learn and evaluated F1 score on support tickets.
+
+Experience
+Research Assistant, NLP Lab, 2024
+- Analyzed model outputs and presented qualitative error analysis to faculty.
+

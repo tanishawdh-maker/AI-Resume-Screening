@@ -1,0 +1,16 @@
+Caleb Morris
+Email: caleb.morris@example.com
+
+Education
+BS Information Systems, 2024
+
+Skills
+SQL, Excel, Tableau, dashboarding, business analysis
+
+Projects
+- Created Tableau dashboard for inventory reporting and wrote SQL queries for source data.
+
+Experience
+Business Operations Intern, ShipFast, 2024
+- Documented operational KPIs and assisted with reporting.
+

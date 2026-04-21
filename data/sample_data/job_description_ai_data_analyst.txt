@@ -1,0 +1,19 @@
+Job Title: AI Data Analyst - Hiring Intelligence
+
+Responsibilities
+- Build analytics workflows that combine resume parsing, candidate ranking, and recruiter dashboards.
+- Use Python, SQL, pandas, scikit-learn, NLP, and data visualization to turn hiring data into insights.
+- Create explainable scoring logic for candidate-job fit and communicate recommendations to HR stakeholders.
+- Partner with product and recruiting teams to define KPIs, shortlist criteria, and quality metrics.
+
+Required Skills
+Python, SQL, pandas, scikit-learn, NLP, statistics, data visualization, Streamlit, business analysis
+
+Preferred Skills
+FastAPI, sentence-transformers, LLM, prompt engineering, Tableau, Power BI, GitHub
+
+Qualifications
+- Master's degree in Data Science, Analytics, Computer Science, AI, or related field.
+- 0-2 years of internship, academic, or project experience.
+- Ability to explain technical work clearly to non-technical stakeholders.
+

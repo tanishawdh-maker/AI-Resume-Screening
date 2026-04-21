@@ -1,0 +1,17 @@
+Jacob Singh
+Email: jacob.singh@example.com
+
+Education
+Bachelor of Science in Statistics, Penn State, 2023
+
+Skills
+SQL, Excel, Power BI, Tableau, statistics, data visualization, product analytics, dashboarding
+
+Projects
+- Developed Power BI and Tableau dashboards tracking conversion, retention, and revenue KPIs for 300K records.
+- Automated SQL reporting pipelines that reduced weekly reporting time by 40%.
+
+Experience
+Data Analyst Intern, MarketplaceNow, 2024
+- Presented product insights to operations and product stakeholders.
+

@@ -1,0 +1,18 @@
+Ethan Brown
+Email: ethan.brown@example.com
+GitHub: https://github.com/ethan-data
+
+Education
+BS Computer Science, Rutgers University, 2023
+
+Skills
+Python, FastAPI, Docker, machine learning, SQL, API
+
+Projects
+- Built REST API services in FastAPI for a prediction demo and deployed Docker containers locally.
+- Created a machine learning model for churn prediction using pandas and scikit-learn.
+
+Experience
+Software Developer Intern, MetricsFlow, 2023
+- Implemented backend endpoints and debugged API performance issues.
+

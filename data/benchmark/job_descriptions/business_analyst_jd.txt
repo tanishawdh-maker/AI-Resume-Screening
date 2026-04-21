@@ -1,0 +1,17 @@
+Job Title: Business Analyst - Operations Transformation
+
+Responsibilities
+- Gather requirements from stakeholders and document business processes, workflows, risks, and KPIs.
+- Analyze operational data, identify process improvement opportunities, and support roadmap decisions.
+- Collaborate with product, operations, and engineering teams to translate needs into clear specifications.
+
+Required Skills
+requirements gathering, stakeholder management, business analysis, process improvement, Excel, KPI
+
+Preferred Skills
+SQL, Tableau, Jira, documentation, dashboarding
+
+Qualifications
+- Bachelor's or Master's degree in Business Analytics, Information Systems, Management, or related field.
+- Strong communication, documentation, and analytical problem-solving skills.
+

@@ -1,0 +1,17 @@
+Job Title: Product Analyst
+
+Responsibilities
+- Analyze product funnels, retention, onboarding behavior, and feature adoption.
+- Build dashboards and recurring KPI reports for product and leadership teams.
+- Design A/B testing readouts and translate results into business recommendations.
+
+Required Skills
+SQL, Excel, product analytics, business analysis, statistics, A/B testing, data visualization
+
+Preferred Skills
+Python, Tableau, Power BI, cohort analysis, dashboarding
+
+Qualifications
+- Master's degree in Analytics, Information Systems, Business Analytics, or related field.
+- Strong communication and stakeholder management skills.
+

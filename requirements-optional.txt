@@ -1,0 +1,12 @@
+# Optional integrations. Install only after the base requirements are working.
+
+# spaCy is not required by the app because resume parsing has regex/heuristic fallbacks.
+# Wheels are not available for Python 3.13 at the time this project targets 3.11/3.12.
+spacy>=3.7,<3.9 ; python_version < "3.13"
+
+# Optional LLM interview question generation. The app has a deterministic fallback.
+openai>=1.40,<2.0
+
+# Optional notebook kernel support.
+ipykernel>=6.29,<7.0
+

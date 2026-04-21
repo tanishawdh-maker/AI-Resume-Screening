@@ -1,0 +1,23 @@
+Sofia Ramirez
+Email: sofia.ramirez@example.com | Phone: 718-555-0177
+GitHub: https://github.com/sofiar-ai
+
+Education
+MS Artificial Intelligence, Stevens Institute of Technology, 2025
+
+Skills
+Python, PyTorch, deep learning, NLP, LLM, prompt engineering, semantic search, FastAPI, Streamlit, numpy, pandas
+
+Projects
+- Created a semantic search assistant for policy documents using sentence-transformers and vector similarity.
+- Built an LLM-based interview question generator with fallback template logic.
+- Trained a text classification model for support ticket routing and monitored model precision.
+
+Experience
+Applied AI Research Assistant, Stevens AI Lab, 2024 - 2025
+- Prototyped NLP workflows for document understanding.
+- Evaluated models using precision, recall, F1 score, and qualitative error analysis.
+
+Certifications
+DeepLearning.AI NLP Specialization
+

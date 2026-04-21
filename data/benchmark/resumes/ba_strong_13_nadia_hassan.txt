@@ -1,0 +1,19 @@
+Nadia Hassan
+Email: nadia.hassan@example.com
+LinkedIn: https://www.linkedin.com/in/nadiahassan
+
+Education
+MS Information Systems, Indiana University, 2025
+
+Skills
+requirements gathering, stakeholder management, business analysis, process improvement, Excel, KPI, SQL, Jira, documentation
+
+Projects
+- Led requirements gathering workshops and documented workflows for a claims process redesign.
+- Built Excel KPI trackers and SQL analysis that identified 18% cycle-time reduction opportunity.
+- Created Jira user stories and acceptance criteria for engineering handoff.
+
+Experience
+Business Analyst Intern, HealthOps, 2024
+- Collaborated with operations and product stakeholders to prioritize roadmap improvements.
+

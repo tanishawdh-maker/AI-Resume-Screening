@@ -1,0 +1,21 @@
+Maya Shah
+Email: maya.shah@example.com
+LinkedIn: https://www.linkedin.com/in/mayashah
+GitHub: https://github.com/mayashah-ai
+
+Education
+MS Artificial Intelligence, Carnegie Mellon University, 2025
+
+Skills
+Python, FastAPI, LLM, RAG, vector database, model serving, machine learning, Docker, AWS, prompt engineering, evaluation metrics
+
+Projects
+- Built a deployed FastAPI RAG service using Python, OpenAI-compatible LLMs, and a vector database for policy search across 500K+ records.
+- Designed model evaluation dashboards tracking retrieval precision, hallucination flags, and answer latency, reducing review time by 35%.
+- Implemented Dockerized inference pipeline with API monitoring and fallback prompts.
+
+Experience
+AI Engineering Intern, TalentOps AI, 2024
+- Developed production API endpoints for resume intelligence and model serving workflows.
+- Collaborated with product and engineering teams to convert prototypes into internal tools.
+

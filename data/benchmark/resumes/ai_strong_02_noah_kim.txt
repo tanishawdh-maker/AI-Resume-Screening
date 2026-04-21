@@ -1,0 +1,19 @@
+Noah Kim
+Email: noah.kim@example.com
+GitHub: https://github.com/noahkimml
+
+Education
+Master of Science in Computer Science, Georgia Tech, 2024
+
+Skills
+Python, FastAPI, machine learning, LLM, RAG, vector database, Docker, Streamlit, API, model serving
+
+Projects
+- Developed a Python RAG application with FastAPI APIs, vector database retrieval, and Streamlit review interface for 200K documents.
+- Built model serving scripts and batch evaluation jobs that improved retrieval hit rate by 22%.
+- Deployed Docker containers on AWS for an internal semantic search assistant.
+
+Experience
+Machine Learning Engineer Intern, DocuSense, 2024
+- Implemented inference pipeline monitoring and troubleshooting playbooks for LLM applications.
+

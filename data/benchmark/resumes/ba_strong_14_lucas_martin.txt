@@ -1,0 +1,17 @@
+Lucas Martin
+Email: lucas.martin@example.com
+
+Education
+MBA, Business Analytics, 2024
+
+Skills
+business analysis, requirements gathering, stakeholder management, process improvement, Excel, KPI, Tableau, documentation
+
+Projects
+- Designed current-state and future-state process maps for vendor onboarding and reduced approval handoffs by 25%.
+- Built Tableau KPI dashboard and presented process recommendations to leadership.
+
+Experience
+Operations Analyst Intern, FinServe, 2024
+- Facilitated stakeholder interviews and converted business needs into documented requirements.
+

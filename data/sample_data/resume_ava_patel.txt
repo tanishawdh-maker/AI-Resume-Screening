@@ -1,0 +1,27 @@
+Ava Patel
+Email: ava.patel@example.com | Phone: 312-555-0184
+LinkedIn: https://www.linkedin.com/in/avapatel
+GitHub: https://github.com/avapatel
+
+Education
+Master of Science in Data Science, Northeastern University, 2025
+Bachelor of Engineering in Computer Science, Gujarat Technological University, 2022
+
+Skills
+Python, SQL, pandas, numpy, scikit-learn, machine learning, NLP, FastAPI, Streamlit, Tableau, GitHub, statistics
+
+Projects
+- Built an NLP resume screening prototype using TF-IDF, sentence-transformers, and explainable candidate scoring.
+- Developed a customer churn prediction model in Python and scikit-learn with feature importance reporting.
+- Created Tableau dashboards for product adoption, cohort retention, and KPI monitoring.
+
+Experience
+Data Science Intern, BrightHire Analytics, 2024
+- Cleaned candidate and recruiting funnel data using Python and SQL.
+- Built dashboards that helped recruiters compare skill gaps and interview conversion rates.
+- Presented weekly hiring intelligence insights to HR stakeholders.
+
+Certifications
+Google Data Analytics Certificate
+AWS Cloud Practitioner
+

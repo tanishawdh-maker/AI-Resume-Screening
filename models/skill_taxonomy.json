@@ -1,0 +1,9 @@
+{
+  "programming": ["python", "sql", "r", "java", "javascript", "git", "github"],
+  "data_science": ["machine learning", "deep learning", "statistics", "scikit-learn", "pandas", "numpy", "tensorflow", "pytorch", "nlp", "natural language processing"],
+  "analytics": ["excel", "tableau", "power bi", "data visualization", "a/b testing", "product analytics", "business analysis", "dashboarding", "kpi", "cohort analysis"],
+  "data_engineering": ["etl", "spark", "airflow", "aws", "azure", "gcp", "sqlite", "postgresql"],
+  "applied_ai": ["llm", "prompt engineering", "semantic search", "sentence-transformers", "fastapi", "streamlit", "api design"],
+  "hr_tech": ["resume screening", "talent intelligence", "candidate ranking", "skill matching", "workforce analytics"]
+}
+

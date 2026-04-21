@@ -1,0 +1,16 @@
+Omar Ali
+Email: omar.ali@example.com
+
+Education
+MS Information Systems, 2025
+
+Skills
+Python, FastAPI, LLM, RAG, vector database, model serving, API, machine learning, Docker, AWS
+
+Projects
+- Completed coursework in emerging technologies and artificial intelligence.
+
+Experience
+IT Support Assistant, Campus IT, 2024
+- Helped users troubleshoot laptop and account issues.
+

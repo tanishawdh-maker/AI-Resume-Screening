@@ -1,0 +1,17 @@
+Job Title: AI Engineer - LLM Applications
+
+Responsibilities
+- Build and deploy LLM-powered applications using Python, FastAPI, RAG, vector databases, and model evaluation workflows.
+- Design inference pipelines, APIs, monitoring, and retrieval quality checks for production AI systems.
+- Collaborate with product and engineering teams to translate AI prototypes into reliable internal tools.
+
+Required Skills
+Python, FastAPI, LLM, RAG, vector database, model serving, API, machine learning
+
+Preferred Skills
+Docker, AWS, prompt engineering, Streamlit, monitoring, evaluation metrics
+
+Qualifications
+- Bachelor's or Master's degree in Computer Science, AI, Data Science, or related field.
+- 1+ years of project, internship, or applied AI engineering experience.
+

@@ -1,0 +1,24 @@
+Michael Chen
+Email: michael.chen@example.com | Phone: 646-555-0199
+LinkedIn: https://www.linkedin.com/in/michaelchen-analytics
+
+Education
+Master's in Business Analytics, University of Texas at Dallas, 2025
+
+Skills
+SQL, Excel, Power BI, Tableau, product analytics, business analysis, statistics, A/B testing, Python, dashboarding
+
+Projects
+- Designed a Power BI executive dashboard for sales pipeline health and regional performance.
+- Ran an A/B testing analysis for onboarding flows and recommended product changes.
+- Built SQL data marts for weekly business review metrics.
+
+Experience
+Product Analyst Intern, SaaSWorks, 2024
+- Partnered with product managers to define KPIs and analyze activation funnels.
+- Used SQL and Python to identify churn risk segments.
+- Communicated findings to non-technical teams with clear visuals and recommendations.
+
+Certifications
+Microsoft Power BI Data Analyst Associate
+
